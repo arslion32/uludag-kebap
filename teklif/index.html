@@ -723,6 +723,309 @@
         color: var(--subtle);
       }
 
+      /* Social Media Mockup Showcase */
+      .social-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: start;
+      }
+
+      .ig-card {
+        border-radius: 22px;
+        overflow: hidden;
+        background: #161310;
+        border: 1px solid rgba(228, 182, 112, 0.24);
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+      }
+
+      .ig-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      }
+
+      .ig-user {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .ig-avatar {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        padding: 2px;
+        background: linear-gradient(135deg, #f59e0b, #e4b670, #173e26);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .ig-avatar-in {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        background: #173e26;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 4px;
+      }
+
+      .ig-avatar-in img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      .ig-handle {
+        font-size: 12.5px;
+        font-weight: 700;
+        color: var(--ivory);
+        line-height: 1.2;
+      }
+
+      .ig-loc {
+        font-size: 10.5px;
+        color: var(--muted);
+      }
+
+      .ig-type-tag {
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--gold);
+        background: rgba(200, 138, 59, 0.14);
+        border: 1px solid rgba(228, 182, 112, 0.28);
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-weight: 600;
+      }
+
+      .ig-art {
+        position: relative;
+        aspect-ratio: 4 / 5;
+        overflow: hidden;
+        background: #120f0c;
+      }
+
+      .ig-art img.bg {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .ig-art-frame {
+        position: absolute;
+        inset: 14px;
+        border: 1px solid rgba(228, 182, 112, 0.35);
+        pointer-events: none;
+      }
+
+      .ig-art-overlay {
+        position: absolute;
+        inset: 0;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background: linear-gradient(
+          to bottom,
+          rgba(12, 10, 8, 0.68) 0%,
+          rgba(12, 10, 8, 0.1) 40%,
+          rgba(12, 10, 8, 0.92) 100%
+        );
+      }
+
+      .ig-art-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .ig-art-logo {
+        height: 26px;
+        width: auto;
+        object-fit: contain;
+        opacity: 0.95;
+      }
+
+      .ig-art-est {
+        font-size: 10px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--gold);
+        font-weight: 600;
+      }
+
+      .ig-art-copy .script {
+        font-size: 30px;
+        color: var(--gold);
+        line-height: 1;
+      }
+
+      .ig-art-copy h4 {
+        margin-top: 4px;
+        font-size: 26px;
+        line-height: 1.08;
+        color: var(--ivory);
+      }
+
+      .ig-art-copy p {
+        margin-top: 8px;
+        font-size: 12px;
+        line-height: 1.5;
+        color: #d9d0c5;
+      }
+
+      .ig-caption {
+        padding: 14px 16px 16px;
+        font-size: 12px;
+        line-height: 1.55;
+        color: var(--muted);
+      }
+
+      .ig-caption strong {
+        color: var(--ivory);
+        margin-right: 4px;
+      }
+
+      .ig-actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 8px;
+        font-size: 12px;
+        color: var(--ivory);
+      }
+
+      .ig-hashtags {
+        margin-top: 6px;
+        font-size: 11px;
+        color: var(--gold);
+        opacity: 0.85;
+      }
+
+      /* Vertical Story Phone Mockup */
+      .story-phone {
+        position: relative;
+        width: 100%;
+        max-width: 310px;
+        margin: 0 auto;
+        aspect-ratio: 9 / 16;
+        border-radius: 34px;
+        overflow: hidden;
+        background: #120f0c;
+        border: 3px solid rgba(228, 182, 112, 0.35);
+        box-shadow: 0 28px 70px rgba(0, 0, 0, 0.78);
+      }
+
+      .story-phone img.bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(0.74);
+      }
+
+      .story-overlay {
+        position: relative;
+        z-index: 2;
+        height: 100%;
+        padding: 14px 18px 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background: linear-gradient(
+          to bottom,
+          rgba(12, 10, 8, 0.72) 0%,
+          rgba(12, 10, 8, 0.15) 38%,
+          rgba(12, 10, 8, 0.88) 100%
+        );
+      }
+
+      .story-bars {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+        margin-bottom: 10px;
+      }
+
+      .story-bars span {
+        height: 2.5px;
+        border-radius: 99px;
+        background: rgba(255, 255, 255, 0.32);
+      }
+
+      .story-bars span.active {
+        background: var(--gold);
+      }
+
+      .story-poll {
+        background: rgba(20, 17, 14, 0.86);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(228, 182, 112, 0.35);
+        border-radius: 16px;
+        padding: 13px;
+        margin-bottom: 12px;
+      }
+
+      .story-poll-q {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--gold);
+        text-align: center;
+        margin-bottom: 9px;
+      }
+
+      .poll-opt {
+        position: relative;
+        overflow: hidden;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.08);
+        padding: 8px 11px;
+        margin-top: 6px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--ivory);
+      }
+
+      .poll-fill {
+        position: absolute;
+        inset: 0;
+        background: rgba(200, 138, 59, 0.32);
+        z-index: 0;
+      }
+
+      .poll-opt span {
+        position: relative;
+        z-index: 1;
+      }
+
+      .story-cta-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 10px 14px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, var(--copper), var(--gold));
+        color: #120f0c;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
       /* Reveal Animation */
       .reveal {
         opacity: 0;
@@ -762,6 +1065,9 @@
         .packages-grid {
           grid-template-columns: repeat(3, 1fr);
         }
+        .social-grid {
+          grid-template-columns: 1fr 1fr 0.92fr;
+        }
       }
 
       @media print {
@@ -794,6 +1100,7 @@
         <nav class="nav-links">
           <a href="#vizyon">Vizyon</a>
           <a href="#paketler">Paketler</a>
+          <a href="#ornekler">Örnekler</a>
           <a href="#karsilastirma">Karşılaştırma</a>
           <a href="#surec">Süreç</a>
         </nav>
@@ -1024,9 +1331,9 @@
 
               <ul class="pkg-list">
                 <li><span class="check">✓</span><span><strong>2. Paketteki tüm Web, SEO, Çift Dil &amp; QR Menü özellikleri dahil</strong></span></li>
-                <li><span class="check">✓</span><span>Ayda <strong>12 özel tasarım Post / Carousel</strong> (kurumsal Uludağ görsel dili)</span></li>
-                <li><span class="check">✓</span><span>Ayda <strong>4–6 hareketli Reels videosu</strong> (yapay zeka &amp; dijital stüdyo kurgusu)</span></li>
-                <li><span class="check">✓</span><span>Ayda <strong>20–25 aktif Story</strong> (günlük sofra, özel günler &amp; rezervasyon akışı)</span></li>
+                <li><span class="check">✓</span><span>Ayda <strong>8–10 özel tasarım Post / Carousel</strong> (kurumsal Uludağ görsel dili)</span></li>
+                <li><span class="check">✓</span><span>Ayda <strong>4 hareketli Reels videosu</strong> (yapay zeka &amp; dijital stüdyo kurgusu)</span></li>
+                <li><span class="check">✓</span><span>Ayda <strong>8–12 aktif Story</strong> (hafta sonu rezervasyon, anket &amp; özel gün akışı)</span></li>
                 <li><span class="check">✓</span><span>Aylık içerik takvimi, profesyonel metin yazarlığı &amp; hashtag stratejisi</span></li>
                 <li><span class="check">✓</span><span>Ankara şube çevresine yönelik <strong>Instagram/Facebook reklam yönetimi</strong></span></li>
                 <li><span class="check">✓</span><span>Aylık erişim, etkileşim ve rezervasyon dönüşüm performans raporu</span></li>
@@ -1037,6 +1344,171 @@
                 Reklam bütçesi marka tarafından doğrudan Meta’ya ödenir. Önerilen çalışma süresi: 6 ay.
               </div>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Media Examples Showcase -->
+      <section id="ornekler" style="border-top: 1px solid rgba(255,255,255,0.06);">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-script font-script">Örnek İçerikler</div>
+            <h2 class="section-title font-serif">
+              Sosyal Medya <em>Örnek Tasarımları</em>
+            </h2>
+            <p class="section-sub">
+              3. Pakette <strong>@uludagkebap1956</strong> hesabınız için üreteceğimiz kurumsal
+              Instagram Post ve Story tasarımlarından canlı önizlemeler.
+            </p>
+          </div>
+
+          <div class="social-grid">
+            <!-- Post Mockup 1 -->
+            <article class="ig-card reveal">
+              <div class="ig-head">
+                <div class="ig-user">
+                  <div class="ig-avatar">
+                    <div class="ig-avatar-in">
+                      <img src="../images/uludag-logo-white.png" alt="Uludağ" />
+                    </div>
+                  </div>
+                  <div>
+                    <div class="ig-handle">uludagkebap1956</div>
+                    <div class="ig-loc">Ulus Merkez · Ankara</div>
+                  </div>
+                </div>
+                <span class="ig-type-tag">Post Örneği</span>
+              </div>
+
+              <div class="ig-art">
+                <img class="bg" src="../images/iskender-butter.jpg" alt="Uludağ Kebap Post Örneği" />
+                <div class="ig-art-overlay">
+                  <div class="ig-art-top">
+                    <img class="ig-art-logo" src="../images/uludag-logo-white.png" alt="Uludağ Logo" />
+                    <span class="ig-art-est">ANKARA · 1956</span>
+                  </div>
+                  <div class="ig-art-copy">
+                    <div class="script font-script">70 Yıllık İmza</div>
+                    <h4 class="font-serif">Kızgın Tereyağının İlk Damlası.</h4>
+                    <p>Düz serilmiş kızarmış pide, incecik yaprak et ve bakır cezvede köpürtülen taze tereyağı.</p>
+                  </div>
+                </div>
+                <div class="ig-art-frame"></div>
+              </div>
+
+              <div class="ig-caption">
+                <div class="ig-actions">
+                  <span>♡ &nbsp; 💬 &nbsp; ✈</span>
+                  <span style="color: var(--gold); font-size: 11px;">1.482 beğeni</span>
+                </div>
+                <strong>uludagkebap1956</strong>
+                1956’dan beri değişmeyen lezzet ritüeli. Bu akşam Ankara’daki 4 şubemizde sofranız hazır.
+                <div class="ig-hashtags">#uludagkebap #ankara1956 #iskender #ankaralezzetleri</div>
+              </div>
+            </article>
+
+            <!-- Post Mockup 2 -->
+            <article class="ig-card reveal">
+              <div class="ig-head">
+                <div class="ig-user">
+                  <div class="ig-avatar">
+                    <div class="ig-avatar-in">
+                      <img src="../images/uludag-logo-white.png" alt="Uludağ" />
+                    </div>
+                  </div>
+                  <div>
+                    <div class="ig-handle">uludagkebap1956</div>
+                    <div class="ig-loc">Çayyolu · Panora · GOP</div>
+                  </div>
+                </div>
+                <span class="ig-type-tag">Post Örneği</span>
+              </div>
+
+              <div class="ig-art">
+                <img class="bg" src="../images/kuzu-izgara.jpg" alt="Kuzu Pirzola Post Örneği" />
+                <div class="ig-art-overlay">
+                  <div class="ig-art-top">
+                    <img class="ig-art-logo" src="../images/uludag-logo-white.png" alt="Uludağ Logo" />
+                    <span class="ig-art-est">HER GÜN 11:30–24:00</span>
+                  </div>
+                  <div class="ig-art-copy">
+                    <div class="script font-script">Meşe Közünde</div>
+                    <h4 class="font-serif">Kuzu Pirzola &amp; Şaşlık Keyfi.</h4>
+                    <p>24 saat özel terbiyesinde dinlendirilmiş süt kuzu etleri, yüksek ısılı doğal meşe közünde.</p>
+                  </div>
+                </div>
+                <div class="ig-art-frame"></div>
+              </div>
+
+              <div class="ig-caption">
+                <div class="ig-actions">
+                  <span>♡ &nbsp; 💬 &nbsp; ✈</span>
+                  <span style="color: var(--gold); font-size: 11px;">1.120 beğeni</span>
+                </div>
+                <strong>uludagkebap1956</strong>
+                Hafta sonu aile sofraları için Ulus, Çayyolu, Panora AVM ve Gaziosmanpaşa şubelerimize bekliyoruz.
+                <div class="ig-hashtags">#kuzupirzola #ankaraetlokantasi #cayyolu #panora</div>
+              </div>
+            </article>
+
+            <!-- Story Mockup 3 -->
+            <div class="reveal" style="display: flex; flex-direction: column; align-items: center;">
+              <div class="story-phone">
+                <img class="bg" src="../images/kunefe.jpg" alt="Hatay Künefe Story Örneği" />
+                <div class="story-overlay">
+                  <div>
+                    <div class="story-bars">
+                      <span class="active"></span>
+                      <span></span>
+                      <span></span>
+                    </div>
+                    <div class="ig-user">
+                      <div class="ig-avatar" style="width: 30px; height: 30px;">
+                        <div class="ig-avatar-in">
+                          <img src="../images/uludag-logo-white.png" alt="Uludağ" />
+                        </div>
+                      </div>
+                      <div>
+                        <div class="ig-handle" style="font-size: 11.5px;">uludagkebap1956 <span style="opacity: 0.6; font-weight: 400;">2s</span></div>
+                        <div class="ig-loc" style="font-size: 10px;">Story Örneği · 9:16</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div style="text-align: center; margin-bottom: 14px;">
+                      <div class="font-script" style="font-size: 32px; color: var(--gold); line-height: 1;">
+                        Hafta Sonu Sofrası
+                      </div>
+                      <div class="font-serif" style="font-size: 22px; font-weight: 700; margin-top: 4px; line-height: 1.15;">
+                        Bu Akşam Masanız Hazır mı?
+                      </div>
+                    </div>
+
+                    <div class="story-poll">
+                      <div class="story-poll-q">Bu Akşam Tercihiniz?</div>
+                      <div class="poll-opt">
+                        <div class="poll-fill" style="width: 68%;"></div>
+                        <span>🔥 Uludağ Kebap</span>
+                        <span>%68</span>
+                      </div>
+                      <div class="poll-opt">
+                        <div class="poll-fill" style="width: 32%;"></div>
+                        <span>✨ Kuzu Şaşlık</span>
+                        <span>%32</span>
+                      </div>
+                    </div>
+
+                    <div class="story-cta-pill">
+                      4 Şubede Rezervasyon ↗
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-top: 12px; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold);">
+                Etkileşimli Story Örneği (9:16)
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -1093,7 +1565,7 @@
                   <td class="yes">✓</td>
                 </tr>
                 <tr>
-                  <td>Aylık 12 Post + 4–6 Dijital Reels + 20–25 Story</td>
+                  <td>Aylık 8–10 Post + 4 Dijital Reels + 8–12 Story</td>
                   <td class="no">—</td>
                   <td class="no">—</td>
                   <td class="yes">✓</td>
