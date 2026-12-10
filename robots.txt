@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uludagkebap.com.tr/sitemap.xml
