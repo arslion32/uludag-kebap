@@ -1,0 +1,1213 @@
+<!doctype html>
+<html lang="tr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ULUDAĞ (1956) — Dijital Dönüşüm & Teklif Sunumu</title>
+    <meta
+      name="description"
+      content="Uludağ Et Lokantası & Kebapçısı (1956) için özel hazırlanmış yeni nesil web sitesi, SEO ve sosyal medya yönetimi teklif sunumu."
+    />
+    <meta name="theme-color" content="#120F0C" />
+    <link rel="icon" type="image/png" href="../images/uludag-logo-green.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #120f0c;
+        --bg-elev: #1a1612;
+        --bg-card: #1d1813;
+        --green: #173e26;
+        --copper: #c88a3b;
+        --gold: #e4b670;
+        --ivory: #faf4ea;
+        --muted: #b5aba0;
+        --subtle: #7f766c;
+        --border: rgba(228, 182, 112, 0.16);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        background-color: var(--bg);
+        color: var(--ivory);
+        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        overflow-x: clip;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .font-serif {
+        font-family: 'Playfair Display', Georgia, serif;
+      }
+
+      .font-script {
+        font-family: 'Great Vibes', cursive;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Subtle atmospheric backdrop */
+      .bg-glow {
+        background-image:
+          radial-gradient(ellipse 65% 45% at 50% 0%, rgba(200, 138, 59, 0.16), transparent 65%),
+          radial-gradient(ellipse 45% 40% at 85% 30%, rgba(23, 62, 38, 0.25), transparent 65%);
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Sticky Header */
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(18, 15, 12, 0.86);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .topbar-inner {
+        height: 74px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .brand-lockup {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        text-decoration: none;
+        color: var(--ivory);
+      }
+
+      .brand-lockup img {
+        height: 36px;
+        width: auto;
+        object-fit: contain;
+      }
+
+      .brand-divider {
+        width: 1px;
+        height: 24px;
+        background: rgba(228, 182, 112, 0.28);
+      }
+
+      .brand-tag {
+        font-size: 11px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold);
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      .nav-links {
+        display: none;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 12px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        font-weight: 500;
+        transition: color 0.2s;
+        white-space: nowrap;
+      }
+
+      .nav-links a:hover {
+        color: var(--gold);
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 22px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        text-decoration: none;
+        white-space: nowrap;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition: all 0.22s ease;
+      }
+
+      .btn-gold {
+        background: linear-gradient(135deg, var(--copper), var(--gold));
+        color: #120f0c;
+        box-shadow: 0 10px 28px rgba(200, 138, 59, 0.28);
+      }
+
+      .btn-gold:hover {
+        filter: brightness(1.08);
+        transform: translateY(-1px);
+      }
+
+      .btn-outline {
+        background: rgba(255, 255, 255, 0.03);
+        color: var(--ivory);
+        border-color: rgba(228, 182, 112, 0.35);
+      }
+
+      .btn-outline:hover {
+        background: rgba(228, 182, 112, 0.12);
+        border-color: var(--gold);
+      }
+
+      .btn-green {
+        background: var(--green);
+        color: var(--ivory);
+        border-color: rgba(228, 182, 112, 0.3);
+      }
+
+      .btn-green:hover {
+        background: #1f5132;
+      }
+
+      /* Hero */
+      .hero {
+        position: relative;
+        padding: 72px 0 64px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+        align-items: center;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 14px;
+        border-radius: 999px;
+        background: rgba(23, 62, 38, 0.45);
+        border: 1px solid rgba(228, 182, 112, 0.3);
+        color: var(--gold);
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      .pill-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #34d399;
+        box-shadow: 0 0 10px #34d399;
+      }
+
+      .hero-title {
+        margin-top: 20px;
+        font-size: clamp(2.3rem, 5.4vw, 4.1rem);
+        line-height: 1.06;
+        font-weight: 700;
+        color: var(--ivory);
+      }
+
+      .hero-title em {
+        color: var(--gold);
+        font-style: italic;
+        font-weight: 600;
+      }
+
+      .hero-desc {
+        margin-top: 20px;
+        max-width: 600px;
+        font-size: 15px;
+        line-height: 1.75;
+        color: var(--muted);
+        font-weight: 300;
+      }
+
+      .hero-actions {
+        margin-top: 30px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      /* Demo Preview Frame */
+      .preview-card {
+        position: relative;
+        border-radius: 22px;
+        overflow: hidden;
+        background: var(--bg-card);
+        border: 1px solid rgba(228, 182, 112, 0.28);
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+      }
+
+      .preview-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 16px;
+        background: #15110e;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .dots {
+        display: flex;
+        gap: 6px;
+      }
+
+      .dots span {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.18);
+      }
+
+      .preview-url {
+        font-size: 11px;
+        color: var(--gold);
+        letter-spacing: 0.04em;
+      }
+
+      .preview-body {
+        position: relative;
+        aspect-ratio: 16 / 10;
+        overflow: hidden;
+      }
+
+      .preview-body img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        filter: brightness(0.78);
+        transition: transform 0.8s ease;
+      }
+
+      .preview-card:hover .preview-body img {
+        transform: scale(1.04);
+      }
+
+      .preview-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(18, 15, 12, 0.94) 8%, rgba(18, 15, 12, 0.25) 55%, rgba(18, 15, 12, 0.35) 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 24px;
+      }
+
+      .preview-overlay .script {
+        font-size: 30px;
+        color: var(--gold);
+        line-height: 1;
+      }
+
+      .preview-overlay h3 {
+        font-size: 26px;
+        margin-top: 4px;
+      }
+
+      .preview-overlay p {
+        margin-top: 6px;
+        font-size: 13px;
+        color: #d6cdc2;
+      }
+
+      /* KPI Strip */
+      .kpi-strip {
+        margin-top: 44px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .kpi-box {
+        padding: 20px;
+        border-radius: 16px;
+        background: rgba(26, 22, 18, 0.85);
+        border: 1px solid var(--border);
+      }
+
+      .kpi-val {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--gold);
+        line-height: 1.1;
+      }
+
+      .kpi-label {
+        margin-top: 6px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      /* Sections */
+      section {
+        padding: 80px 0;
+      }
+
+      .section-head {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 48px;
+      }
+
+      .section-script {
+        font-size: 38px;
+        color: var(--gold);
+        line-height: 1;
+      }
+
+      .section-title {
+        margin-top: 4px;
+        font-size: clamp(1.9rem, 4vw, 3rem);
+        font-weight: 700;
+        line-height: 1.14;
+      }
+
+      .section-title em {
+        color: var(--gold);
+        font-style: italic;
+      }
+
+      .section-sub {
+        margin-top: 14px;
+        font-size: 14px;
+        line-height: 1.7;
+        color: var(--muted);
+      }
+
+      /* Value Pillars */
+      .pillars {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .pillar-card {
+        padding: 28px;
+        border-radius: 20px;
+        background: var(--bg-elev);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-top: 2px solid var(--copper);
+      }
+
+      .pillar-num {
+        font-size: 11px;
+        letter-spacing: 0.24em;
+        color: var(--gold);
+        font-weight: 700;
+      }
+
+      .pillar-card h3 {
+        margin-top: 10px;
+        font-size: 22px;
+        color: var(--ivory);
+      }
+
+      .pillar-card p {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 1.7;
+        color: var(--muted);
+      }
+
+      /* Pricing Packages */
+      .packages-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        align-items: stretch;
+      }
+
+      .pkg {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        padding: 32px 26px;
+        border-radius: 24px;
+        background: var(--bg-elev);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: transform 0.25s ease, border-color 0.25s ease;
+      }
+
+      .pkg:hover {
+        transform: translateY(-4px);
+        border-color: rgba(228, 182, 112, 0.45);
+      }
+
+      .pkg.featured {
+        background: linear-gradient(180deg, rgba(23, 62, 38, 0.42) 0%, #1a1612 52%);
+        border: 1.5px solid var(--gold);
+        box-shadow: 0 26px 70px rgba(0, 0, 0, 0.7), 0 0 36px rgba(200, 138, 59, 0.16);
+      }
+
+      .pkg.premium {
+        background: linear-gradient(180deg, rgba(200, 138, 59, 0.14) 0%, #1a1612 45%);
+        border: 1px solid rgba(228, 182, 112, 0.42);
+      }
+
+      .pkg-badge {
+        position: absolute;
+        top: -13px;
+        right: 24px;
+        padding: 5px 14px;
+        border-radius: 999px;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      .badge-gold {
+        background: linear-gradient(135deg, var(--copper), var(--gold));
+        color: #120f0c;
+      }
+
+      .badge-green {
+        background: var(--green);
+        color: var(--gold);
+        border: 1px solid rgba(228, 182, 112, 0.45);
+      }
+
+      .pkg-kicker {
+        font-size: 11px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--gold);
+        font-weight: 600;
+      }
+
+      .pkg-name {
+        margin-top: 8px;
+        font-size: 26px;
+        line-height: 1.2;
+      }
+
+      .pkg-tagline {
+        margin-top: 8px;
+        font-size: 13px;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+
+      .pkg-price-wrap {
+        margin-top: 22px;
+        padding: 18px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .pkg-price {
+        font-size: 32px;
+        font-weight: 700;
+        color: var(--ivory);
+        line-height: 1.1;
+      }
+
+      .pkg-price small {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--muted);
+      }
+
+      .pkg-price-note {
+        margin-top: 6px;
+        font-size: 12px;
+        color: var(--gold);
+      }
+
+      .pkg-monthly {
+        margin-top: 12px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: rgba(200, 138, 59, 0.12);
+        border: 1px solid rgba(228, 182, 112, 0.28);
+        font-size: 13px;
+        color: var(--ivory);
+      }
+
+      .pkg-monthly strong {
+        color: var(--gold);
+        font-size: 16px;
+      }
+
+      .pkg-list {
+        margin-top: 22px;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        flex: 1;
+      }
+
+      .pkg-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        font-size: 13.5px;
+        line-height: 1.55;
+        color: #dfd7cc;
+      }
+
+      .check {
+        flex-shrink: 0;
+        width: 18px;
+        height: 18px;
+        margin-top: 2px;
+        border-radius: 50%;
+        background: rgba(228, 182, 112, 0.16);
+        color: var(--gold);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        font-weight: 700;
+      }
+
+      .pkg-foot {
+        margin-top: 26px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      /* Comparison Table */
+      .table-wrap {
+        overflow-x: auto;
+        border-radius: 20px;
+        border: 1px solid var(--border);
+        background: var(--bg-elev);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 680px;
+      }
+
+      th,
+      td {
+        padding: 16px 18px;
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+        font-size: 13.5px;
+      }
+
+      th:first-child,
+      td:first-child {
+        text-align: left;
+        font-weight: 500;
+        color: var(--ivory);
+      }
+
+      thead th {
+        background: rgba(23, 62, 38, 0.35);
+        color: var(--gold);
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-weight: 700;
+      }
+
+      tbody tr:last-child td {
+        border-bottom: none;
+        background: rgba(200, 138, 59, 0.08);
+        font-weight: 700;
+        color: var(--gold);
+      }
+
+      .yes {
+        color: var(--gold);
+        font-weight: 700;
+        font-size: 16px;
+      }
+
+      .no {
+        color: rgba(255, 255, 255, 0.22);
+      }
+
+      /* Process Timeline */
+      .steps {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .step {
+        padding: 24px;
+        border-radius: 18px;
+        background: var(--bg-elev);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .step-day {
+        font-size: 11px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold);
+        font-weight: 700;
+      }
+
+      .step h4 {
+        margin-top: 8px;
+        font-size: 19px;
+      }
+
+      .step p {
+        margin-top: 8px;
+        font-size: 13.5px;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+
+      /* Closing CTA */
+      .closing-box {
+        padding: 40px 28px;
+        border-radius: 26px;
+        background: linear-gradient(135deg, rgba(23, 62, 38, 0.65), rgba(26, 22, 18, 0.95));
+        border: 1px solid rgba(228, 182, 112, 0.35);
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: center;
+      }
+
+      .terms-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 16px;
+        font-size: 13.5px;
+        color: #dfd7cc;
+      }
+
+      .terms-list strong {
+        color: var(--gold);
+      }
+
+      .footer {
+        padding: 36px 0 48px;
+        border-top: 1px solid rgba(255, 255, 255, 0.07);
+        text-align: center;
+        font-size: 12px;
+        color: var(--subtle);
+      }
+
+      /* Reveal Animation */
+      .reveal {
+        opacity: 0;
+        transform: translateY(22px);
+        transition: opacity 0.65s ease, transform 0.65s ease;
+      }
+
+      .reveal.in {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (min-width: 768px) {
+        .kpi-strip {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        .pillars {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .steps {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        .closing-box {
+          padding: 48px;
+          grid-template-columns: 1.35fr 0.65fr;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .nav-links {
+          display: flex;
+        }
+        .hero-grid {
+          grid-template-columns: 1.08fr 0.92fr;
+          gap: 48px;
+        }
+        .packages-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      @media print {
+        .topbar,
+        .no-print {
+          display: none !important;
+        }
+        body {
+          background: #120f0c !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .reveal {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-glow">
+    <!-- Sticky Header -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="#top" class="brand-lockup">
+          <img src="../images/uludag-logo-white.png" alt="Uludağ 1956" />
+          <span class="brand-divider"></span>
+          <span class="brand-tag">Teklif Sunumu</span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="#vizyon">Vizyon</a>
+          <a href="#paketler">Paketler</a>
+          <a href="#karsilastirma">Karşılaştırma</a>
+          <a href="#surec">Süreç</a>
+        </nav>
+
+        <a href="../index.html" target="_blank" rel="noopener" class="btn btn-gold">
+          Canlı Siteyi Aç ↗
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero / Cover -->
+    <main id="top">
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <div class="pill">
+                <span class="pill-dot"></span>
+                <span>Özel Dijital Dönüşüm Teklifi · 2026</span>
+              </div>
+              <h1 class="hero-title font-serif">
+                1956 Mirasına Yakışan
+                <em>Yeni Nesil Dijital Vitrin.</em>
+              </h1>
+              <p class="hero-desc">
+                Ankara’nın 70 yıllık lezzet beldesi <strong>Uludağ Et Lokantası &amp; Kebapçısı</strong>’nın
+                4 şubesini (Ulus Merkez, Çayyolu, Panora AVM, Gaziosmanpaşa) modern web tasarımı,
+                Google görünürlüğü ve düzenli sosyal medya içerik yönetimiyle bir üst seviyeye taşıyan
+                paket seçeneklerimizi aşağıda inceleyebilirsiniz.
+              </p>
+
+              <div class="hero-actions no-print">
+                <a href="../index.html" target="_blank" rel="noopener" class="btn btn-gold">
+                  Canlı Web Demosunu İncele ↗
+                </a>
+                <a href="#paketler" class="btn btn-outline">
+                  Teklif Paketlerini Gör ↓
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Live Demo Preview Card -->
+            <a
+              href="../index.html"
+              target="_blank"
+              rel="noopener"
+              class="preview-card"
+              style="text-decoration: none; color: inherit"
+            >
+              <div class="preview-bar">
+                <div class="dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="preview-url">uludagkebap.com.tr · Yeni Konsept</span>
+              </div>
+              <div class="preview-body">
+                <img src="../images/iskender-butter.jpg" alt="Uludağ Kebap Canlı Demo Önizleme" />
+                <div class="preview-overlay">
+                  <div class="script font-script">Ankara · 1956</div>
+                  <h3 class="font-serif">Kızgın Tereyağının İlk Damlası.</h3>
+                  <p>İnteraktif tereyağı sahnesi, 3D rulo menü ve 4 şube vitrini hazır.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="kpi-strip reveal">
+            <div class="kpi-box">
+              <div class="kpi-val font-serif tabular-nums">1956</div>
+              <div class="kpi-label">70 yıllık köklü marka mirasına özel kurumsal tasarım</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val font-serif tabular-nums">4 Şube</div>
+              <div class="kpi-label">Ulus, Çayyolu, Panora AVM &amp; Gaziosmanpaşa tek merkezde</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val font-serif tabular-nums">10–14 Gün</div>
+              <div class="kpi-label">Onay sonrası hızlı kurulum ve canlı yayın süreci</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val font-serif">360°</div>
+              <div class="kpi-label">Web sitesi, Google SEO ve aylık sosyal medya yönetimi</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Value Pillars -->
+      <section id="vizyon">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-script font-script">Neden Şimdi?</div>
+            <h2 class="section-title font-serif">
+              Sadece Bir Web Sitesi Değil, <em>Dijital Prestij.</em>
+            </h2>
+            <p class="section-sub">
+              Misafirlerinizin büyük çoğunluğu restorana gelmeden önce Google’dan veya Instagram’dan
+              markanızı inceler. İlk 3 saniyede bıraktığınız izlenim doğrudan masa doluluğunu belirler.
+            </p>
+          </div>
+
+          <div class="pillars">
+            <article class="pillar-card reveal">
+              <div class="pillar-num">01 · İLK İZLENİM</div>
+              <h3 class="font-serif">Sektörde Fark Yaratan Deneyim</h3>
+              <p>
+                Klasik şablon siteler yerine; tereyağı dökümü, porselen imza tabaklar ve 3D rulo menüyle
+                Uludağ’ın 70 yıllık lezzet kalitesini ekranda hissettiren özel tasarım.
+              </p>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-num">02 · HIZLI DÖNÜŞÜM</div>
+              <h3 class="font-serif">Mobilde Tek Dokunuşla Rezervasyon</h3>
+              <p>
+                4 şubenin adresi, telefonu, yol tarifi, şube seçmeli rezervasyon talebi ve 7/24 soruları
+                yanıtlayan akıllı Uludağ Asistanı ile ziyaretçiyi zahmetsizce misafire dönüştürür.
+              </p>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-num">03 · SÜREKLİ BÜYÜME</div>
+              <h3 class="font-serif">Google &amp; Instagram’da Güçlü Görünürlük</h3>
+              <p>
+                Yerel SEO, Google Haritalar optimizasyonu ve yapay zeka destekli stüdyo kalitesinde
+                post, story ve Reels içerikleriyle Ankara’daki yeni misafirlere düzenli erişim.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 Packages -->
+      <section id="paketler" style="border-top: 1px solid rgba(255,255,255,0.06);">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-script font-script">Teklif Seçenekleri</div>
+            <h2 class="section-title font-serif">
+              İhtiyacınıza Özel <em>3 Farklı Paket</em>
+            </h2>
+            <p class="section-sub">
+              İster yalnızca yeni nesil web sitesiyle başlayın, ister SEO + QR Menü + aylık sosyal
+              medya yönetimiyle tüm dijital süreçleri tek elden büyütün.
+            </p>
+          </div>
+
+          <div class="packages-grid">
+            <!-- Package 1 -->
+            <article class="pkg reveal">
+              <div class="pkg-kicker">Paket 01</div>
+              <h3 class="pkg-name font-serif">Kurumsal Vitrin</h3>
+              <p class="pkg-tagline">
+                Hazırladığımız özel tasarım yeni nesil web sitesinin eksiksiz kurulumu ve yayına alınması.
+              </p>
+
+              <div class="pkg-price-wrap">
+                <div class="pkg-price font-serif tabular-nums">
+                  75.000 ₺ <small>+ KDV</small>
+                </div>
+                <div class="pkg-price-note">Tek seferlik kurulum bedeli</div>
+              </div>
+
+              <ul class="pkg-list">
+                <li><span class="check">✓</span><span>İnteraktif tereyağı açılış sahnesi ve özel kurumsal tasarım (canlı demo)</span></li>
+                <li><span class="check">✓</span><span>Masaüstünde dikey, mobilde yatay 3D rulo dijital menü</span></li>
+                <li><span class="check">✓</span><span>4 Ankara şubesi için özel kartlar, tek tıkla arama &amp; yol tarifi</span></li>
+                <li><span class="check">✓</span><span>Şube seçmeli online masa rezervasyon talep formu</span></li>
+                <li><span class="check">✓</span><span>7/24 menü ve şube sorularını yanıtlayan Uludağ Asistanı (ChatBot)</span></li>
+                <li><span class="check">✓</span><span>uludagkebap.com.tr yayına alma, SSL güvenlik ve mobil hız optimizasyonu</span></li>
+                <li><span class="check">✓</span><span>Yayın sonrası <strong>1 ay ücretsiz</strong> teknik destek &amp; güncelleme</span></li>
+              </ul>
+
+              <div class="pkg-foot">
+                Hızlı ve prestijli bir web sitesi yenilemesi için ideal başlangıç.
+              </div>
+            </article>
+
+            <!-- Package 2 (Recommended) -->
+            <article class="pkg featured reveal">
+              <span class="pkg-badge badge-gold">Önerilen Paket</span>
+              <div class="pkg-kicker">Paket 02</div>
+              <h3 class="pkg-name font-serif">Dijital Prestij &amp; SEO</h3>
+              <p class="pkg-tagline">
+                Web sitesini Google’da üst sıralara taşıyan, 4 şubede QR menü ve çift dil sunan tam altyapı.
+              </p>
+
+              <div class="pkg-price-wrap">
+                <div class="pkg-price font-serif tabular-nums">
+                  115.000 ₺ <small>+ KDV</small>
+                </div>
+                <div class="pkg-price-note">Tek seferlik kurulum · 6 ay bakım dahil</div>
+              </div>
+
+              <ul class="pkg-list">
+                <li><span class="check">✓</span><span><strong>1. Paketteki tüm web sitesi özellikleri dahil</strong></span></li>
+                <li><span class="check">✓</span><span>Kapsamlı Teknik &amp; Yerel SEO (Schema.org restoran &amp; 4 şube verileri)</span></li>
+                <li><span class="check">✓</span><span>4 şube için Google Haritalar (Business Profile) optimizasyonu</span></li>
+                <li><span class="check">✓</span><span>WhatsApp &amp; sosyal medya kurumsal paylaşım kartları (Open Graph)</span></li>
+                <li><span class="check">✓</span><span>Google Analytics 4 &amp; Search Console ziyaretçi takip kurulumu</span></li>
+                <li><span class="check">✓</span><span><strong>Türkçe / İngilizce</strong> çift dil desteği (yabancı misafirler için)</span></li>
+                <li><span class="check">✓</span><span>4 şubeye özel masada okutulabilir <strong>QR Masa Menüsü</strong> tasarımı</span></li>
+                <li><span class="check">✓</span><span><strong>6 ay ücretsiz</strong> bakım, güvenlik ve menü/duyuru güncellemeleri</span></li>
+              </ul>
+
+              <div class="pkg-foot">
+                Google aramaları ve 4 şube operasyonu için en yüksek geri dönüşlü paket.
+              </div>
+            </article>
+
+            <!-- Package 3 (360 Social Media) -->
+            <article class="pkg premium reveal">
+              <span class="pkg-badge badge-green">360° Büyüme</span>
+              <div class="pkg-kicker">Paket 03</div>
+              <h3 class="pkg-name font-serif">360° Marka &amp; Sosyal Medya</h3>
+              <p class="pkg-tagline">
+                Web sitesi + SEO + Instagram &amp; Facebook (@uludagkebap1956) düzenli içerik ve reklam yönetimi.
+              </p>
+
+              <div class="pkg-price-wrap">
+                <div class="pkg-price font-serif tabular-nums">
+                  95.000 ₺ <small>+ KDV</small>
+                </div>
+                <div class="pkg-price-note">Web &amp; SEO kurulumu (20.000 ₺ paket avantajlı)</div>
+                <div class="pkg-monthly tabular-nums">
+                  + Aylık Sosyal Medya Yönetimi: <strong>35.000 ₺ / ay</strong> + KDV
+                </div>
+              </div>
+
+              <ul class="pkg-list">
+                <li><span class="check">✓</span><span><strong>2. Paketteki tüm Web, SEO, Çift Dil &amp; QR Menü özellikleri dahil</strong></span></li>
+                <li><span class="check">✓</span><span>Ayda <strong>12 özel tasarım Post / Carousel</strong> (kurumsal Uludağ görsel dili)</span></li>
+                <li><span class="check">✓</span><span>Ayda <strong>4–6 hareketli Reels videosu</strong> (yapay zeka &amp; dijital stüdyo kurgusu)</span></li>
+                <li><span class="check">✓</span><span>Ayda <strong>20–25 aktif Story</strong> (günlük sofra, özel günler &amp; rezervasyon akışı)</span></li>
+                <li><span class="check">✓</span><span>Aylık içerik takvimi, profesyonel metin yazarlığı &amp; hashtag stratejisi</span></li>
+                <li><span class="check">✓</span><span>Ankara şube çevresine yönelik <strong>Instagram/Facebook reklam yönetimi</strong></span></li>
+                <li><span class="check">✓</span><span>Aylık erişim, etkileşim ve rezervasyon dönüşüm performans raporu</span></li>
+                <li><span class="check">✓</span><span>Sözleşme boyunca web sitesi bakım &amp; menü güncellemeleri ücretsiz</span></li>
+              </ul>
+
+              <div class="pkg-foot">
+                Reklam bütçesi marka tarafından doğrudan Meta’ya ödenir. Önerilen çalışma süresi: 6 ay.
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison Matrix -->
+      <section id="karsilastirma">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-script font-script">Tek Bakışta</div>
+            <h2 class="section-title font-serif">
+              Paket <em>Karşılaştırma</em> Tablosu
+            </h2>
+          </div>
+
+          <div class="table-wrap reveal">
+            <table>
+              <thead>
+                <tr>
+                  <th>Hizmet &amp; Kapsam</th>
+                  <th>1. Kurumsal Vitrin</th>
+                  <th>2. Dijital Prestij &amp; SEO</th>
+                  <th>3. 360° Sosyal Medya</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Özel Tasarım İnteraktif Web Sitesi (Canlı Demo)</td>
+                  <td class="yes">✓</td>
+                  <td class="yes">✓</td>
+                  <td class="yes">✓</td>
+                </tr>
+                <tr>
+                  <td>3D Rulo Menü, 4 Şube Vitrini &amp; Online Rezervasyon</td>
+                  <td class="yes">✓</td>
+                  <td class="yes">✓</td>
+                  <td class="yes">✓</td>
+                </tr>
+                <tr>
+                  <td>7/24 Akıllı Uludağ Asistanı (ChatBot)</td>
+                  <td class="yes">✓</td>
+                  <td class="yes">✓</td>
+                  <td class="yes">✓</td>
+                </tr>
+                <tr>
+                  <td>Teknik SEO, Schema.org &amp; 4 Şube Google Haritalar</td>
+                  <td class="no">—</td>
+                  <td class="yes">✓</td>
+                  <td class="yes">✓</td>
+                </tr>
+                <tr>
+                  <td>Türkçe / İngilizce Çift Dil &amp; 4 Şube QR Masa Menüsü</td>
+                  <td class="no">—</td>
+                  <td class="yes">✓</td>
+                  <td class="yes">✓</td>
+                </tr>
+                <tr>
+                  <td>Aylık 12 Post + 4–6 Dijital Reels + 20–25 Story</td>
+                  <td class="no">—</td>
+                  <td class="no">—</td>
+                  <td class="yes">✓</td>
+                </tr>
+                <tr>
+                  <td>Lokasyon Bazlı Meta Reklam Yönetimi &amp; Aylık Rapor</td>
+                  <td class="no">—</td>
+                  <td class="no">—</td>
+                  <td class="yes">✓</td>
+                </tr>
+                <tr>
+                  <td>Ücretsiz Bakım &amp; Menü Güncelleme</td>
+                  <td>1 Ay</td>
+                  <td>6 Ay</td>
+                  <td>Sözleşme Boyunca</td>
+                </tr>
+                <tr class="tabular-nums">
+                  <td>Yatırım Bedeli (+ KDV)</td>
+                  <td>75.000 ₺</td>
+                  <td>115.000 ₺</td>
+                  <td>95.000 ₺ + 35.000 ₺/ay</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process & Terms -->
+      <section id="surec" style="border-top: 1px solid rgba(255,255,255,0.06);">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-script font-script">Yol Haritası</div>
+            <h2 class="section-title font-serif">
+              Teslim Süreci &amp; <em>Çalışma Planı</em>
+            </h2>
+          </div>
+
+          <div class="steps reveal">
+            <div class="step">
+              <div class="step-day">1 – 2. Gün</div>
+              <h4 class="font-serif">Onay &amp; İçerik Toplama</h4>
+              <p>Seçilen paketin onayı, güncel menü/şube detayları ve alan adı erişimlerinin alınması.</p>
+            </div>
+            <div class="step">
+              <div class="step-day">3 – 7. Gün</div>
+              <h4 class="font-serif">Revize &amp; Entegrasyon</h4>
+              <p>Gerekli görsel/metin düzenlemeleri, çift dil, QR menü ve rezervasyon bildirim bağlantıları.</p>
+            </div>
+            <div class="step">
+              <div class="step-day">8 – 11. Gün</div>
+              <h4 class="font-serif">SEO &amp; Mobil Testler</h4>
+              <p>Google Schema verileri, hız optimizasyonu ve tüm iOS/Android cihazlarda son kontroller.</p>
+            </div>
+            <div class="step">
+              <div class="step-day">12 – 14. Gün</div>
+              <h4 class="font-serif">Canlı Yayın &amp; Başlangıç</h4>
+              <p>uludagkebap.com.tr yayını, QR kod teslimi ve (3. pakette) ilk ay sosyal medya takvimi startı.</p>
+            </div>
+          </div>
+
+          <div class="closing-box reveal" style="margin-top: 44px;">
+            <div>
+              <div class="pkg-kicker">Ödeme &amp; Geçerlilik Koşulları</div>
+              <h3 class="font-serif" style="font-size: 28px; margin-top: 8px;">
+                Birlikte Başlamak İçin Hazırız.
+              </h3>
+              <ul class="terms-list">
+                <li><strong>Ödeme Planı (Web):</strong> %50 proje başlangıcında, %50 site canlıya alındığında.</li>
+                <li><strong>Ödeme Planı (Sosyal Medya):</strong> Her ayın başında düzenli aylık faturalandırma.</li>
+                <li><strong>Teslim Süresi:</strong> Onay sonrası 10 – 14 iş günü.</li>
+                <li><strong>Teklif Geçerliliği:</strong> Sunum tarihinden itibaren 15 gün geçerlidir.</li>
+              </ul>
+            </div>
+
+            <div class="no-print" style="display: flex; flex-direction: column; gap: 12px;">
+              <a href="../index.html" target="_blank" rel="noopener" class="btn btn-gold" style="width: 100%; padding: 15px 22px;">
+                Canlı Web Demosunu Aç ↗
+              </a>
+              <button type="button" onclick="window.print()" class="btn btn-green" style="width: 100%; padding: 15px 22px;">
+                PDF Olarak Kaydet / Yazdır
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        Uludağ Et Lokantası &amp; Kebapçısı (1956) için özel hazırlanmış dijital teklif sunumudur.
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var els = document.querySelectorAll('.reveal');
+        if (!('IntersectionObserver' in window)) {
+          els.forEach(function (el) { el.classList.add('in'); });
+          return;
+        }
+        var obs = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('in');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+        els.forEach(function (el) { obs.observe(el); });
+      })();
+    </script>
+  </body>
+</html>
